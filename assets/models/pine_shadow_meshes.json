@@ -1,0 +1,40 @@
+{
+	"failures": [],
+	"format": 1,
+	"purpose": "distant shadow-only pine casters",
+	"variants": [
+		{
+			"caster": "res://assets/models/pine_shadow_0.res",
+			"normal_repairs": 40,
+			"selected_lod": 2,
+			"source": "res://assets/models/pine_0.res",
+			"source_sha256": "80550b627ef5c7eca76f933e70abb3694e4c57e461679bf0bc0d31239d993941",
+			"triangle_positions_and_bounds_unchanged": true,
+			"triangles": 630,
+			"variant": 0,
+			"winding_repairs": 28
+		},
+		{
+			"caster": "res://assets/models/pine_shadow_1.res",
+			"normal_repairs": 36,
+			"selected_lod": 2,
+			"source": "res://assets/models/pine_1.res",
+			"source_sha256": "2366e54b09f8f71ccf7c51d38f637a0528053a75173b265e9d40edfe75450e81",
+			"triangle_positions_and_bounds_unchanged": true,
+			"triangles": 498,
+			"variant": 1,
+			"winding_repairs": 28
+		},
+		{
+			"caster": "res://assets/models/pine_shadow_2.res",
+			"normal_repairs": 26,
+			"selected_lod": 2,
+			"source": "res://assets/models/pine_2.res",
+			"source_sha256": "2cf7d6db5a8f4c00170c6e339d7def4d6600d4b76ea8ce03f26203f96874365b",
+			"triangle_positions_and_bounds_unchanged": true,
+			"triangles": 416,
+			"variant": 2,
+			"winding_repairs": 15
+		}
+	]
+}

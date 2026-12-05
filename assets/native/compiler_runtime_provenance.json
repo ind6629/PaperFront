@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-10-09T05:38:59.312550+00:00",
+  "scope": "Current native extension statically links GNU libstdc++ and libgcc; this record and exact local compiler notice accompany those runtime portions, not the GCC application. Bound to the native SHA below.",
+  "compiler_version": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "local_license_source": "/usr/share/doc/gcc-13-base/copyright",
+  "notice_sha256": "08c6f3dee4c19aa1e57eb7d4ad45829b2e99656313bd07fa0922e2553f500be5",
+  "runtime_archives": {
+    "/usr/lib/gcc/x86_64-linux-gnu/13/libstdc++.a": "1f5a271fb1917b827ddcc3f65be5bf9bb4ab86be8de6acb6566aa638e92f602c",
+    "/usr/lib/gcc/x86_64-linux-gnu/13/libgcc.a": "d9376c55f97863a4e5fbb6c6beca2591b319bf786f3a7ca56da8964c5662171f"
+  },
+  "native_comment": "\nString dump of section '.comment':\n  [     0]  GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\n\n",
+  "link_command": "/usr/bin/c++ -fPIC -O3 -DNDEBUG -static-libgcc -static-libstdc++ -s -shared -Wl,-soname,libpaper_front_kernels.so -o /home/gc/workspace/paper_war/assets/native/libpaper_front_kernels.so CMakeFiles/paper_front_kernels.dir/src/kernels.cpp.o  bin/libgodot-cpp.linux.template_release.x86_64.a",
+  "link_command_sha256": "237be420aef9cf98282b7d8e0447f079f3ecc18f9dbb6d590b130c5c1de85e58",
+  "primary_license_url": "https://gcc.gnu.org/onlinedocs/libstdc++/manual/license.html",
+  "license": "GPLv3 with GCC Runtime Library Exception 3.1; applicable Target Code permission described in the official license.",
+  "native_sha256": "ad58d2ad16b63aad8197126831d8b0dbe19b4f667046bdf16f591fca9c27bcfb",
+  "link_file_sha256": "926076069aacf2b95c1c3f24c9ed2a66b808b90a577a87c433412c0b1bd8dc69",
+  "godot_cpp_archive_sha256": "d68df927b147e06fba5ef39dcfbe26a8ccbba1bbf98d0ea1ee8d08b61cfd5eec",
+  "compile_flags": "-O3 -DNDEBUG -fPIC -O3 -ffp-contract=off -fno-exceptions",
+  "native_source_sha256": {
+    "native/src/geometry_queries.hpp": "51d27378cbde048330da3f82a2f996b70d13fb3409be292295c5adb002f09354",
+    "native/src/ground_movement.hpp": "1dbf77c30760635f30aa07b8179ed50dba7270083cad1edacf176a6162abb8d0",
+    "native/src/kernels.cpp": "824d0a716a5fc4457b10f5b12d752abab5c62bc41b59b5ca6ba719c420d0b667",
+    "native/src/render_batch.hpp": "49daf565253cc06afbe02a4bdaf86ed1e1078f5fc0c7a79cc77cd8b859836693",
+    "native/src/repair_support.hpp": "d56461e2235016b713f46aaa525127088f2430aaef8d49090f2f694c53369a16",
+    "native/src/sight_mask.hpp": "4b882e5ee9f81cb11111b9b199790a82a54eddf6f106718a4e735ca608be2e7d",
+    "native/src/spatial_index.hpp": "1a132cc1fc697917bf4dad80940ca32c460adb6c8dc74e9059a112b0ee74cd37",
+    "native/src/terrain_mask.hpp": "717ed19ca752cbd225d66dab9581b16b5f459a9434ccf9773eafb6de7366cc11",
+    "native/src/unit_tick.hpp": "c739444e6ff5b55d8681e8543db20052599b74bc94e2c66bcc821f519bb4784f",
+    "native/src/volume_pose.hpp": "b207e28328b8b1c60ae8a747c9caf9a1edad063098a237ac114cf57c084f5a79",
+    "native/src/world_model_cache.hpp": "343ce073bb661cf5dfe955f5a36d6bcab03e09baef6e57f8bf8470a3ebcad4d3",
+    "native/src/world_sync.hpp": "0d5e8897ed5b7f39bfe2303d94d366c9c01442b0d6be7a981dcfad21e0a46494"
+  }
+}

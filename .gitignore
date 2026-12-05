@@ -1,0 +1,15 @@
+.godot/
+artifacts/
+.aws/
+.codex/
+.agents/
+__pycache__/
+*.pyc
+*.tmp
+
+native/build/
+native/build-windows/
+assets/native/paper_front_kernels.dll
+
+# Generated AI review telemetry is retained locally, not shipped as source.
+/ai/duel/*_records/**/*_review.json
